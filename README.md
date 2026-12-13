@@ -40,6 +40,8 @@ from long ones instantly
 - https://www.unscreen.com/ : background remover
 - https://app.getmunch.com/  : Create once. Repurpose to Dozens of pieces on every platform. Analyze engagement.
 
+- https://tohd.video/ : Free AI video upscaler that runs in your browser via WebGPU without uploading your video.
+
 ## Audio
 
 - https://krisp.ai/ : Krisp improves the productivity of online meetings with its AI-powered Voice Clarity and Meeting Assistant.
