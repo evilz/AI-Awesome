@@ -40,7 +40,7 @@ from long ones instantly
 - https://www.unscreen.com/ : background remover
 - https://app.getmunch.com/  : Create once. Repurpose to Dozens of pieces on every platform. Analyze engagement.
 
-## Audio
+- https://tohd.video/ : Free AI video upscaler that runs in your browser via WebGPU without uploading your video. ## Audio
 
 - https://krisp.ai/ : Krisp improves the productivity of online meetings with its AI-powered Voice Clarity and Meeting Assistant.
 - https://cleanvoice.ai/ : Cleanvoice is an artificial intelligence which removes filler sounds, stuttering and mouth sounds from your podcast or audio recording
